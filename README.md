@@ -186,6 +186,7 @@
 
 ## JavaScript 
 
+- [sefinek/Cloudflare-WAF-Expressions](https://github.com/sefinek/Cloudflare-WAF-Expressions) - Cloudflare WAF (Web Application Firewall) rules with a script for automatic updates. Block unwanted and malicious requests to improve the security of your origin server. The solution also supports int
 - [superbasicstudio/fresh-mayhem](https://github.com/superbasicstudio/fresh-mayhem) - Open-source interactive learning web app for HackRF + PortaPack H4M. Safety guides, app breakdowns, frequency maps, and interactive visualizations.
 - [datalog/qrcode-svg](https://github.com/datalog/qrcode-svg) - QR Code generator. Lightweight, dependency-free, vanilla JavaScript.
 - [krestaino/bitprint](https://github.com/krestaino/bitprint) - :closed_lock_with_key: Print your Bitwarden vault.
