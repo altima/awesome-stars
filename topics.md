@@ -37,6 +37,7 @@
 - [electron](#electron)
 - [embedded](#embedded)
 - [esp32](#esp32)
+- [express](#express)
 - [flipperzero](#flipperzero)
 - [framework](#framework)
 - [git](#git)
@@ -272,6 +273,10 @@
 - [arendst/Tasmota](https://github.com/arendst/Tasmota) - Alternative firmware for ESP8266 and ESP32 based devices with easy configuration using webUI, OTA updates, automation using timers or rules, expandability and entirely local control over MQTT, HTTP, S
 - [jczic/MicroWebSrv](https://github.com/jczic/MicroWebSrv) - A micro HTTP Web server that supports WebSockets, html/python language templating and routing handlers, for MicroPython (used on Pycom modules & ESP32)
 
+## express 
+
+- [sefinek/Cloudflare-WAF-Expressions](https://github.com/sefinek/Cloudflare-WAF-Expressions) - Cloudflare WAF (Web Application Firewall) rules with a script for automatic updates. Block unwanted and malicious requests to improve the security of your origin server. The solution also supports int
+
 ## flipperzero 
 
 - [DarkFlippers/unleashed-firmware](https://github.com/DarkFlippers/unleashed-firmware) - Flipper Zero Unleashed Firmware
@@ -442,6 +447,7 @@
 
 ## nodejs 
 
+- [sefinek/Cloudflare-WAF-Expressions](https://github.com/sefinek/Cloudflare-WAF-Expressions) - Cloudflare WAF (Web Application Firewall) rules with a script for automatic updates. Block unwanted and malicious requests to improve the security of your origin server. The solution also supports int
 - [dweinstein/node-google-play](https://github.com/dweinstein/node-google-play) - Get details and download apps from https://play.google.com by emulating an Android (Nexus 5X) device by default. For a rust version of this library check out https://github.com/dweinstein/rs-google-pl
 - [ekristen/dns-proxy](https://github.com/ekristen/dns-proxy) - Simple DNS Proxy written in Node.JS. Override hosts, domains, or tlds. Redirect certain domains to different nameservers.
 - [microsoft/botframework-sdk](https://github.com/microsoft/botframework-sdk) - Bot Framework provides the most comprehensive experience for building conversation applications.
@@ -694,6 +700,7 @@
 
 ## server 
 
+- [sefinek/Cloudflare-WAF-Expressions](https://github.com/sefinek/Cloudflare-WAF-Expressions) - Cloudflare WAF (Web Application Firewall) rules with a script for automatic updates. Block unwanted and malicious requests to improve the security of your origin server. The solution also supports int
 - [http-party/http-server](https://github.com/http-party/http-server) - A simple, zero-configuration, command-line http server
 
 ## serverless 
