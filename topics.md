@@ -470,6 +470,7 @@
 
 ## others 
 
+- [FreifunkVogtland/site](https://github.com/FreifunkVogtland/site) - vogtland.freifunk.net Website
 - [openwrt/openwrt](https://github.com/openwrt/openwrt) - This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins.  We will continue to accept Pull Requests here. They will be merged
 - [ngxson/esp32-usb-to-airprint](https://github.com/ngxson/esp32-usb-to-airprint) - Add AirPrint / AirScan support to your old printer, using just a cheap ESP32-S3
 - [KoStard/ESP32S3-USB-Keyboard-To-BLE](https://github.com/KoStard/ESP32S3-USB-Keyboard-To-BLE) - Add BLE to your USB Keyboard
